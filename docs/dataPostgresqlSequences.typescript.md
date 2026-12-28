@@ -4,7 +4,9 @@
 
 ### DataPostgresqlSequences <a name="DataPostgresqlSequences" id="@cdktn/provider-postgresql.dataPostgresqlSequences.DataPostgresqlSequences"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/data-sources/sequences postgresql_sequences}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/data-sources/sequences | postgresql_sequences}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-postgresql.dataPostgresqlSequences.DataPostgresqlSequences.Initializer"></a>
 
@@ -464,7 +466,7 @@ The construct id used in the generated config for the DataPostgresqlSequences to
 
 The id of the existing DataPostgresqlSequences that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/data-sources/sequences#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/data-sources/sequences#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -824,7 +826,7 @@ const dataPostgresqlSequencesConfig: dataPostgresqlSequences.DataPostgresqlSeque
 | <code><a href="#@cdktn/provider-postgresql.dataPostgresqlSequences.DataPostgresqlSequencesConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-postgresql.dataPostgresqlSequences.DataPostgresqlSequencesConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-postgresql.dataPostgresqlSequences.DataPostgresqlSequencesConfig.property.database">database</a></code> | <code>string</code> | The PostgreSQL database which will be queried for sequence names. |
-| <code><a href="#@cdktn/provider-postgresql.dataPostgresqlSequences.DataPostgresqlSequencesConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/data-sources/sequences#id DataPostgresqlSequences#id}. |
+| <code><a href="#@cdktn/provider-postgresql.dataPostgresqlSequences.DataPostgresqlSequencesConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/data-sources/sequences#id \| DataPostgresqlSequences#id}. |
 | <code><a href="#@cdktn/provider-postgresql.dataPostgresqlSequences.DataPostgresqlSequencesConfig.property.likeAllPatterns">likeAllPatterns</a></code> | <code>string[]</code> | Expression(s) which will be pattern matched against sequence names in the query using the PostgreSQL LIKE ALL operator. |
 | <code><a href="#@cdktn/provider-postgresql.dataPostgresqlSequences.DataPostgresqlSequencesConfig.property.likeAnyPatterns">likeAnyPatterns</a></code> | <code>string[]</code> | Expression(s) which will be pattern matched against sequence names in the query using the PostgreSQL LIKE ANY operator. |
 | <code><a href="#@cdktn/provider-postgresql.dataPostgresqlSequences.DataPostgresqlSequencesConfig.property.notLikeAllPatterns">notLikeAllPatterns</a></code> | <code>string[]</code> | Expression(s) which will be pattern matched against sequence names in the query using the PostgreSQL NOT LIKE ALL operator. |
@@ -913,7 +915,7 @@ public readonly database: string;
 
 The PostgreSQL database which will be queried for sequence names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/data-sources/sequences#database DataPostgresqlSequences#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/data-sources/sequences#database | DataPostgresqlSequences#database}
 
 ---
 
@@ -925,7 +927,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/data-sources/sequences#id DataPostgresqlSequences#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/data-sources/sequences#id | DataPostgresqlSequences#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -942,7 +944,7 @@ public readonly likeAllPatterns: string[];
 
 Expression(s) which will be pattern matched against sequence names in the query using the PostgreSQL LIKE ALL operator.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/data-sources/sequences#like_all_patterns DataPostgresqlSequences#like_all_patterns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/data-sources/sequences#like_all_patterns | DataPostgresqlSequences#like_all_patterns}
 
 ---
 
@@ -956,7 +958,7 @@ public readonly likeAnyPatterns: string[];
 
 Expression(s) which will be pattern matched against sequence names in the query using the PostgreSQL LIKE ANY operator.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/data-sources/sequences#like_any_patterns DataPostgresqlSequences#like_any_patterns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/data-sources/sequences#like_any_patterns | DataPostgresqlSequences#like_any_patterns}
 
 ---
 
@@ -970,7 +972,7 @@ public readonly notLikeAllPatterns: string[];
 
 Expression(s) which will be pattern matched against sequence names in the query using the PostgreSQL NOT LIKE ALL operator.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/data-sources/sequences#not_like_all_patterns DataPostgresqlSequences#not_like_all_patterns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/data-sources/sequences#not_like_all_patterns | DataPostgresqlSequences#not_like_all_patterns}
 
 ---
 
@@ -984,7 +986,7 @@ public readonly regexPattern: string;
 
 Expression which will be pattern matched against sequence names in the query using the PostgreSQL ~ (regular expression match) operator.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/data-sources/sequences#regex_pattern DataPostgresqlSequences#regex_pattern}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/data-sources/sequences#regex_pattern | DataPostgresqlSequences#regex_pattern}
 
 ---
 
@@ -998,7 +1000,7 @@ public readonly schemas: string[];
 
 The PostgreSQL schema(s) which will be queried for sequence names. Queries all schemas in the database by default.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/data-sources/sequences#schemas DataPostgresqlSequences#schemas}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/data-sources/sequences#schemas | DataPostgresqlSequences#schemas}
 
 ---
 
@@ -1016,6 +1018,8 @@ const dataPostgresqlSequencesSequences: dataPostgresqlSequences.DataPostgresqlSe
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataPostgresqlSequencesSequencesList <a name="DataPostgresqlSequencesSequencesList" id="@cdktn/provider-postgresql.dataPostgresqlSequences.DataPostgresqlSequencesSequencesList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-postgresql.dataPostgresqlSequences.DataPostgresqlSequencesSequencesList.Initializer"></a>
 
@@ -1165,6 +1169,8 @@ public readonly fqn: string;
 
 
 ### DataPostgresqlSequencesSequencesOutputReference <a name="DataPostgresqlSequencesSequencesOutputReference" id="@cdktn/provider-postgresql.dataPostgresqlSequences.DataPostgresqlSequencesSequencesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-postgresql.dataPostgresqlSequences.DataPostgresqlSequencesSequencesOutputReference.Initializer"></a>
 
