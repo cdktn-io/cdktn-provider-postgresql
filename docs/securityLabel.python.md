@@ -4,7 +4,9 @@
 
 ### SecurityLabel <a name="SecurityLabel" id="@cdktn/provider-postgresql.securityLabel.SecurityLabel"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/resources/security_label postgresql_security_label}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/resources/security_label | postgresql_security_label}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-postgresql.securityLabel.SecurityLabel.Initializer"></a>
 
@@ -44,7 +46,7 @@ securityLabel.SecurityLabel(
 | <code><a href="#@cdktn/provider-postgresql.securityLabel.SecurityLabel.Initializer.parameter.labelProvider">label_provider</a></code> | <code>str</code> | The provider to apply the security label for. |
 | <code><a href="#@cdktn/provider-postgresql.securityLabel.SecurityLabel.Initializer.parameter.objectName">object_name</a></code> | <code>str</code> | The name of the existing object to apply the security label to. |
 | <code><a href="#@cdktn/provider-postgresql.securityLabel.SecurityLabel.Initializer.parameter.objectType">object_type</a></code> | <code>str</code> | The type of the existing object to apply the security label to. |
-| <code><a href="#@cdktn/provider-postgresql.securityLabel.SecurityLabel.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/resources/security_label#id SecurityLabel#id}. |
+| <code><a href="#@cdktn/provider-postgresql.securityLabel.SecurityLabel.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/resources/security_label#id \| SecurityLabel#id}. |
 
 ---
 
@@ -114,7 +116,7 @@ Must be unique amongst siblings in the same scope
 
 The label to be applied.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/resources/security_label#label SecurityLabel#label}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/resources/security_label#label | SecurityLabel#label}
 
 ---
 
@@ -124,7 +126,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyril
 
 The provider to apply the security label for.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/resources/security_label#label_provider SecurityLabel#label_provider}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/resources/security_label#label_provider | SecurityLabel#label_provider}
 
 ---
 
@@ -134,7 +136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyril
 
 The name of the existing object to apply the security label to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/resources/security_label#object_name SecurityLabel#object_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/resources/security_label#object_name | SecurityLabel#object_name}
 
 ---
 
@@ -144,7 +146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyril
 
 The type of the existing object to apply the security label to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/resources/security_label#object_type SecurityLabel#object_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/resources/security_label#object_type | SecurityLabel#object_type}
 
 ---
 
@@ -152,7 +154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyril
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/resources/security_label#id SecurityLabel#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/resources/security_label#id | SecurityLabel#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -698,7 +700,7 @@ The construct id used in the generated config for the SecurityLabel to import.
 
 The id of the existing SecurityLabel that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/resources/security_label#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/resources/security_label#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1041,7 +1043,7 @@ securityLabel.SecurityLabelConfig(
 | <code><a href="#@cdktn/provider-postgresql.securityLabel.SecurityLabelConfig.property.labelProvider">label_provider</a></code> | <code>str</code> | The provider to apply the security label for. |
 | <code><a href="#@cdktn/provider-postgresql.securityLabel.SecurityLabelConfig.property.objectName">object_name</a></code> | <code>str</code> | The name of the existing object to apply the security label to. |
 | <code><a href="#@cdktn/provider-postgresql.securityLabel.SecurityLabelConfig.property.objectType">object_type</a></code> | <code>str</code> | The type of the existing object to apply the security label to. |
-| <code><a href="#@cdktn/provider-postgresql.securityLabel.SecurityLabelConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/resources/security_label#id SecurityLabel#id}. |
+| <code><a href="#@cdktn/provider-postgresql.securityLabel.SecurityLabelConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/resources/security_label#id \| SecurityLabel#id}. |
 
 ---
 
@@ -1125,7 +1127,7 @@ label: str
 
 The label to be applied.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/resources/security_label#label SecurityLabel#label}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/resources/security_label#label | SecurityLabel#label}
 
 ---
 
@@ -1139,7 +1141,7 @@ label_provider: str
 
 The provider to apply the security label for.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/resources/security_label#label_provider SecurityLabel#label_provider}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/resources/security_label#label_provider | SecurityLabel#label_provider}
 
 ---
 
@@ -1153,7 +1155,7 @@ object_name: str
 
 The name of the existing object to apply the security label to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/resources/security_label#object_name SecurityLabel#object_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/resources/security_label#object_name | SecurityLabel#object_name}
 
 ---
 
@@ -1167,7 +1169,7 @@ object_type: str
 
 The type of the existing object to apply the security label to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/resources/security_label#object_type SecurityLabel#object_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/resources/security_label#object_type | SecurityLabel#object_type}
 
 ---
 
@@ -1179,7 +1181,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/resources/security_label#id SecurityLabel#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cyrilgdn/postgresql/1.27.0/docs/resources/security_label#id | SecurityLabel#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
